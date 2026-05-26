@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**257073melina-arch/257073melina-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate developer from Nepal 🇳🇵  
+Currently pursuing my Bachelor's degree at Kathmandu University 🎓  
 
-Here are some ideas to get you started:
+💻 I love coding and building modern web applications  
+🚀 Interested in Full-Stack Development, AI, and creative tech projects  
+🌱 Always learning new technologies and improving my skills  
+⚡ Fun fact: I enjoy turning ideas into real applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- Frontend: React, Next.js, Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB, PostgreSQL
+- Tools: Git, GitHub, VS Code
+
+### Connect with me
+- 📫 Feel free to reach out and collaborate on exciting projects!
